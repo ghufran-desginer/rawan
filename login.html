@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الدخول | صدى المرارة</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-black d-flex align-items-center vh-100">
+    <div class="container" style="max-width: 400px;">
+        <div class="horror-card text-center shadow-lg border-danger">
+            <h2 class="text-danger mb-4">الدخول إلى الذاكرة</h2>
+            <form class="needs-validation" novalidate>
+                <div class="mb-3 text-start">
+                    <input type="email" class="form-control bg-black text-white border-secondary" placeholder="البريد الإلكتروني" required>
+                    <div class="invalid-feedback text-start">بريد غير صالح.</div>
+                </div>
+                <div class="mb-4 text-start">
+                    <input type="password" class="form-control bg-black text-white border-secondary" placeholder="كلمة السر" required minlength="8">
+                    <div class="invalid-feedback text-start">يجب أن تكون 8 أحرف.</div>
+                </div>
+                <button type="submit" class="btn btn-danger w-100 fw-bold">دخول للظلام</button>
+            </form>
+            <a href="index.html" class="d-block mt-4 text-secondary small">عد إلى الصفحة الرئيسية</a>
+        </div>
+    </div>
+    <script>
+        (function () { 'use strict'; var forms = document.querySelectorAll('.needs-validation'); Array.prototype.slice.call(forms).forEach(function (form) { form.addEventListener('submit', function (event) { if (!form.checkValidity()) { event.preventDefault(); event.stopPropagation(); } form.classList.add('was-validated'); }, false); }); })();
+    </script>
+</body>
+</html>
